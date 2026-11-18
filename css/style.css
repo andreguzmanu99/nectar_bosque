@@ -191,6 +191,53 @@ img {
 }
 
 
+/* ===================== adaptacion moviles ===================== */
+
+
+@media (max-width: 767px) {
+
+   #history .timeline {
+      width: 100%;
+      padding: 0 10px;
+   }
+
+   #history .tli {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      margin-bottom: 30px;
+   }
+
+   #history .tl-left,
+   #history .tl-right {
+      display: block !important;
+      width: 100%;
+      padding: 15px 20px;
+      text-align: center;
+   }
+
+   #history .tl-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      margin: 5px 0;
+   }
+
+   #history .tl-left h5,
+   #history .tl-right h5 {
+      margin-bottom: 12px;
+   }
+
+   #history .tl-left p,
+   #history .tl-right p {
+      line-height: 1.7;
+      margin-bottom: 0;
+   }
+}
+
+
 
 /* ===================== video ===================== */
 .apiarios-main {
